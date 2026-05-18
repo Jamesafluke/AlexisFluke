@@ -1,0 +1,12 @@
+
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- task: DotNetCoreCLI@2
+  inputs:
+    azureSubscription: 'Dev Team(74c2e3ac-be44-401a-acea-768ddd167a5f)'
+    command: 'build'
